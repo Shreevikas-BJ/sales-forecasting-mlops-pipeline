@@ -172,26 +172,26 @@ These metrics help compare the baseline model and XGBoost model in a business-re
 
 ## Project Structure
 
-sales-forecasting-mlops-pipeline/
-│
-├── dashboards/
-│   └── Streamlit dashboard application
-│
-├── data/
-│   └── Raw or sample sales data
-│
-├── models/
-│   └── Saved model artifacts
-│
-├── sql/
-│   └── Snowflake table setup and SQL scripts
-│
-├── src/
-│   └── Core pipeline modules
-│
-├── requirements.txt
-├── run_pipeline.py
-└── README.md
+      sales-forecasting-mlops-pipeline/
+      │
+      ├── dashboards/
+      │   └── Streamlit dashboard application
+      │
+      ├── data/
+      │   └── Raw or sample sales data
+      │
+      ├── models/
+      │   └── Saved model artifacts
+      │
+      ├── sql/
+      │   └── Snowflake table setup and SQL scripts
+      │
+      ├── src/
+      │   └── Core pipeline modules
+      │
+      ├── requirements.txt
+      ├── run_pipeline.py
+      └── README.md
 
 ## Getting Started
 
@@ -311,8 +311,11 @@ Graduate Student, Information Technology and Management
 Illinois Institute of Technology
 
 GitHub: Shreevikas-BJ
+
 LinkedIn: shreevikasbj
+
 Portfolio: datascienceportfol.io/shreevikasbj
+
 
 ## Repository
 
